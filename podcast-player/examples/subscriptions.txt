@@ -1,0 +1,17 @@
+# 推荐播客订阅列表
+# 格式: RSS_URL,自定义名称
+
+# === 中文播客 ===
+https://feeds.fireside.fm/left-right/rss,忽左忽右
+https://anchor.fm/s/2d7e17f8/podcast/rss,随机波动
+https://anchor.fm/s/3a0c7e10/podcast/rss,文化有限
+https://api.vistopia.com.cn/rss/program/4,八分
+https://justpodmedia.com/justpod/justpod.xml,JustPod
+
+# === 英文播客 ===
+https://feeds.simplecast.com/54nAGcIl,The Daily
+https://feeds.feedburner.com/TEDTalks_audio,TED Talks
+https://www.thisamericanlife.org/podcast/rss.xml,This American Life
+
+# === 科技/编程 ===
+https://feeds.megaphone.fm/darknetdiaries,Darknet Diaries
